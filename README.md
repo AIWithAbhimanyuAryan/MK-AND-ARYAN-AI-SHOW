@@ -1,4 +1,4 @@
-# MK & Aryan AI Show
+# Aryan AI Show
 
 This repository is for a new show started by MK and Aryan focused on **Open Source AI**.
 
